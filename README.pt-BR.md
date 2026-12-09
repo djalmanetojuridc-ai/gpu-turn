@@ -6,7 +6,7 @@ Vários terminais, scripts ou agentes de IA usam a mesma placa. Dois trabalhos p
 
 ![Três trabalhos na mesma placa](docs/demo.png)
 
-- Sem servidor e sem dependências: só Python 3.9 ou mais novo.
+- Sem servidor e sem dependências: só Python 3.11 ou mais novo.
 - Atende na ordem de chegada.
 - Se um trabalho cai, a vez passa para o próximo.
 - Também pode esperar a memória de vídeo ficar livre (`--vram`, com `nvidia-smi`).

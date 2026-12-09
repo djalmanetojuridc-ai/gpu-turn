@@ -1,12 +1,14 @@
 # gpu-turn
 
+[![tests](https://github.com/djalmanetojuridc-ai/gpu-turn/actions/workflows/tests.yml/badge.svg)](https://github.com/djalmanetojuridc-ai/gpu-turn/actions/workflows/tests.yml)
+
 **One GPU, many processes, one at a time.** [Português](README.pt-BR.md)
 
 Several terminals, scripts or AI coding agents share one graphics card. Two heavy jobs start together, VRAM runs out, and one dies halfway through. `gpu-turn` makes them wait for each other.
 
 ![Three jobs sharing one GPU](docs/demo.png)
 
-- No server, no daemon, no dependencies: Python 3.9+ standard library.
+- No server, no daemon, no dependencies: Python 3.11+ standard library.
 - First come, first served, across unrelated processes.
 - If a job crashes or is killed, its place is dropped and the next one starts.
 - Can also wait for free VRAM, for programs that are outside the queue.

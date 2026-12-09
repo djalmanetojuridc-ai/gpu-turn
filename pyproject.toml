@@ -7,7 +7,7 @@ name = "gpu-turn"
 version = "0.1.0"
 description = "One GPU, many processes, one at a time. A crash-safe queue with no server and no dependencies."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 license = "MIT"
 keywords = ["gpu", "queue", "cuda", "vram", "ai-agents", "whisper", "nvidia"]
 
